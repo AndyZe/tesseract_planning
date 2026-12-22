@@ -10,6 +10,7 @@ add_library(
   src/example.cpp
   src/basic_cartesian_example.cpp
   src/car_seat_example.cpp
+  src/diff_drive_mobile_manipulator_example.cpp
   src/freespace_hybrid_example.cpp
   src/freespace_ompl_example.cpp
   src/glass_upright_example.cpp
@@ -51,6 +52,7 @@ endmacro()
 
 add_example(tesseract_examples_basic_cartesian_example src/basic_cartesian_example_node.cpp)
 add_example(tesseract_examples_car_seat_example src/car_seat_example_node.cpp)
+add_example(tesseract_examples_diff_drive_mobile_manipulator_example src/diff_drive_mobile_manipulator_example_node.cpp)
 add_example(tesseract_examples_freespace_hybrid_example src/freespace_hybrid_example_node.cpp)
 add_example(tesseract_examples_freespace_ompl_example src/freespace_ompl_example_node.cpp)
 add_example(tesseract_examples_glass_upright_example src/glass_upright_example_node.cpp)
@@ -76,6 +78,7 @@ configure_component(
   TARGETS examples
           tesseract_examples_basic_cartesian_example
           tesseract_examples_car_seat_example
+          tesseract_examples_diff_drive_mobile_manipulator_example
           tesseract_examples_freespace_hybrid_example
           tesseract_examples_freespace_ompl_example
           tesseract_examples_glass_upright_example

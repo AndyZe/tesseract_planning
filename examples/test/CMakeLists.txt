@@ -20,6 +20,17 @@ target_cxx_version(examples_car_seat_example_unit PRIVATE VERSION ${TESSERACT_CX
 add_gtest_discover_tests(examples_car_seat_example_unit)
 add_dependencies(examples_car_seat_example_unit examples)
 
+add_executable(examples_diff_drive_mobile_manipulator_example_unit diff_drive_mobile_manipulator_example_unit.cpp)
+target_link_libraries(examples_diff_drive_mobile_manipulator_example_unit PRIVATE GTest::GTest GTest::Main examples)
+target_compile_options(examples_diff_drive_mobile_manipulator_example_unit PRIVATE ${TESSERACT_COMPILE_OPTIONS_PRIVATE}
+                                                                                   ${TESSERACT_COMPILE_OPTIONS_PUBLIC})
+target_compile_definitions(examples_diff_drive_mobile_manipulator_example_unit
+                           PRIVATE ${TESSERACT_COMPILE_DEFINITIONS_PUBLIC})
+target_clang_tidy(examples_diff_drive_mobile_manipulator_example_unit ENABLE ${TESSERACT_ENABLE_CLANG_TIDY})
+target_cxx_version(examples_diff_drive_mobile_manipulator_example_unit PRIVATE VERSION ${TESSERACT_CXX_VERSION})
+add_gtest_discover_tests(examples_diff_drive_mobile_manipulator_example_unit)
+add_dependencies(examples_diff_drive_mobile_manipulator_example_unit examples)
+
 add_executable(examples_glass_upright_example_unit glass_upright_example_unit.cpp)
 target_link_libraries(examples_glass_upright_example_unit PRIVATE GTest::GTest GTest::Main examples)
 target_compile_options(examples_glass_upright_example_unit PRIVATE ${TESSERACT_COMPILE_OPTIONS_PRIVATE}
